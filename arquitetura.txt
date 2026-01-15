@@ -1,0 +1,9 @@
+1 Stack:
+- Index
+-(tabs)
+   -Inicio
+   -Stack Categorias
+     -listagem de categorias
+     -listagem de produtos de Uma categoria
+   -Sobre mim
+-Produtos Unico
